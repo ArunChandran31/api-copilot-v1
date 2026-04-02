@@ -1,0 +1,64 @@
+{
+  "apis": [
+    {
+      "endpoint": "/login",
+      "method": "POST",
+      "description": "Authenticate a user with email and password. Returns a JWT access token on success."
+    },
+    {
+      "endpoint": "/register",
+      "method": "POST",
+      "description": "Create a new user account. Requires name, email, and password fields."
+    },
+    {
+      "endpoint": "/users/{id}",
+      "method": "GET",
+      "description": "Retrieve a user profile by their unique ID. Requires authentication."
+    },
+    {
+      "endpoint": "/users/{id}",
+      "method": "PUT",
+      "description": "Update an existing user's profile information such as name or email."
+    },
+    {
+      "endpoint": "/users/{id}",
+      "method": "DELETE",
+      "description": "Permanently delete a user account. Admin role required."
+    },
+    {
+      "endpoint": "/products",
+      "method": "GET",
+      "description": "List all available products with optional pagination and category filtering."
+    },
+    {
+      "endpoint": "/products",
+      "method": "POST",
+      "description": "Create a new product entry with name, price, description, and category."
+    },
+    {
+      "endpoint": "/products/{id}",
+      "method": "GET",
+      "description": "Get detailed information about a single product by its ID."
+    },
+    {
+      "endpoint": "/orders",
+      "method": "POST",
+      "description": "Place a new order for a list of products. Requires user authentication."
+    },
+    {
+      "endpoint": "/orders/{id}",
+      "method": "GET",
+      "description": "Retrieve the status and details of a specific order."
+    },
+    {
+      "endpoint": "/logout",
+      "method": "POST",
+      "description": "Invalidate the current user session and revoke the JWT token."
+    },
+    {
+      "endpoint": "/password/reset",
+      "method": "POST",
+      "description": "Request a password reset email for the given user email address."
+    }
+  ]
+}
